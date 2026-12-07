@@ -1,0 +1,10 @@
+title: Fieldnotes
+description: A small corner of the web for ideas, projects, and notes.
+url: ""
+baseurl: ""
+
+markdown: kramdown
+permalink: /blog/:year/:month/:day/:title/
+
+exclude:
+  - README.md
