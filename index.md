@@ -1,41 +1,70 @@
 ---
 layout: default
 title: Home
-description: A small corner of the web for ideas, projects, and notes.
+description: Harley Jones is a T-Level Digital Software Development student and Retail Assistant at Ipswich Town FC.
 ---
 
 <section class="hero">
-  <p class="eyebrow">WELCOME, I'M GLAD YOU'RE HERE</p>
-  <h1>A place for thoughts<br>worth keeping.</h1>
-  <p class="hero-copy">Fieldnotes is a personal blog about ideas, things I’m learning, and projects along the way.</p>
-  <a class="button-link" href="{{ '/blog/' | relative_url }}">Read the blog <span aria-hidden="true">→</span></a>
+  <p class="eyebrow">STUDENT · RETAIL ASSISTANT · IPSWICH, ENGLAND</p>
+  <h1>Hi, I’m Harley Jones.</h1>
+  <p class="hero-copy">I’m studying T-Level Digital Software Development at Suffolk New College and working in retail at Ipswich Town FC. I’m interested in technology, software development, and learning new skills.</p>
+  <div class="hero-actions">
+    <a class="button-link" href="mailto:hj894747@gmail.com">Get in touch <span aria-hidden="true">→</span></a>
+    <a class="text-link" href="https://www.linkedin.com/in/harley-jone" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+  </div>
 </section>
 
-<section class="recent-posts">
+<section class="profile-section">
   <div class="section-heading">
     <div>
-      <p class="eyebrow">FROM THE NOTEBOOK</p>
-      <h2>Recent writing</h2>
+      <p class="eyebrow">EXPERIENCE</p>
+      <h2>Working with people</h2>
     </div>
-    <a class="text-link" href="{{ '/blog/' | relative_url }}">All posts →</a>
   </div>
 
-  {% if site.posts.size > 0 %}
-    <div class="post-list">
-      {% for post in site.posts limit:3 %}
-        <article class="post-card">
-          <p class="post-date">{{ post.date | date: "%B %-d, %Y" }}</p>
-          <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
-          {% if post.description %}
-            <p>{{ post.description | escape }}</p>
-          {% else %}
-            <p>{{ post.excerpt | strip_html | normalize_whitespace | truncate: 150 }}</p>
-          {% endif %}
-          <a class="read-link" href="{{ post.url | relative_url }}">Read note <span aria-hidden="true">→</span></a>
-        </article>
-      {% endfor %}
+  <article class="profile-card">
+    <div class="profile-card-heading">
+      <div>
+        <h3>Retail Assistant</h3>
+        <p class="profile-meta">Ipswich Town FC · June 2026 – Present · Ipswich, England</p>
+      </div>
     </div>
-  {% else %}
-    <p class="empty-note">Your first post will show up here. Add a Markdown file to <code>_posts</code> to get started.</p>
-  {% endif %}
+    <p>I support the retail team across Portman Road, the Buttermarket store, and matchday stalls around the stadium, including Planet Blue and my own matchday wardrobe.</p>
+    <ul class="detail-list">
+      <li>Adapt to different roles and help meet the needs of the retail team.</li>
+      <li>Provide customer service in a fast-paced matchday environment.</li>
+      <li>Stay calm and professional during busy periods, and remain flexible when extra shifts are needed.</li>
+    </ul>
+  </article>
+</section>
+
+<section class="profile-section">
+  <div class="section-heading">
+    <div>
+      <p class="eyebrow">CURRENT STUDIES</p>
+      <h2>Learning software development</h2>
+    </div>
+  </div>
+  <article class="profile-card">
+    <h3>T-Level in Digital Software Development</h3>
+    <p class="profile-meta">Suffolk New College · September 2026 – July 2028</p>
+    <p>I’m building my knowledge of software development while developing communication, teamwork, and business skills.</p>
+  </article>
+</section>
+
+<section class="profile-section">
+  <div class="section-heading">
+    <div>
+      <p class="eyebrow">WHAT I BRING</p>
+      <h2>Skills &amp; recognition</h2>
+    </div>
+  </div>
+  <ul class="tag-list" aria-label="Top skills">
+    <li>Retail replenishment</li>
+    <li>Multi-store operations</li>
+    <li>Active listening</li>
+    <li>Customer service</li>
+    <li>Teamwork</li>
+  </ul>
+  <p class="supporting-copy">Training: Simple Coding and Talk The Talk Training Session. Recognition: University of Cambridge – Speech.</p>
 </section>
