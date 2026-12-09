@@ -5,7 +5,6 @@ description: Harley Jones is a T-Level Digital Software Development student and 
 ---
 
 <section class="hero">
-  <p class="eyebrow">STUDENT · RETAIL ASSISTANT · IPSWICH, ENGLAND</p>
   <h1>Hi, I’m Harley Jones.</h1>
   <p class="hero-copy">I’m studying T-Level Digital Software Development at Suffolk New College and working in retail at Ipswich Town FC. I’m interested in technology, software development, and learning new skills.</p>
   <div class="hero-actions">
