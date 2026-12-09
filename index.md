@@ -9,7 +9,7 @@ description: Harley Jones is a T-Level Digital Software Development student and 
   <h1>Hi, I’m Harley Jones.</h1>
   <p class="hero-copy">I’m studying T-Level Digital Software Development at Suffolk New College and working in retail at Ipswich Town FC. I’m interested in technology, software development, and learning new skills.</p>
   <div class="hero-actions">
-    <a class="button-link" href="mailto:hj894747@gmail.com">Get in touch <span aria-hidden="true">→</span></a>
+    <a class="button-link" href="mailto:hi@harley.software">Get in touch <span aria-hidden="true">→</span></a>
     <a class="text-link" href="https://www.linkedin.com/in/harley-jone" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
   </div>
 </section>
