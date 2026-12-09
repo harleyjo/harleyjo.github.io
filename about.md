@@ -39,6 +39,6 @@ permalink: /about/
   </ul>
 
   <h2>Contact</h2>
-  <p><a href="mailto:hj894747@gmail.com">hj894747@gmail.com</a><br>
+  <p><a href="mailto:hi@harley.software">hi@harley.software</a><br>
   <a href="https://www.linkedin.com/in/harley-jone" target="_blank" rel="noopener noreferrer">Connect with me on LinkedIn</a></p>
 </div>
